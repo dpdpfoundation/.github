@@ -1,0 +1,18 @@
+name: Legal fact check
+description: Confirm or correct a legal statement (including items in TO-VERIFY.md)
+labels: [legal, to-verify]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is the statement?
+      placeholder: spec/01-scope-and-legal-mapping.md, row "Notice language option"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What does the official text say?
+      description: Quote the provision and link to the Gazette or official source.
+    validations:
+      required: true
